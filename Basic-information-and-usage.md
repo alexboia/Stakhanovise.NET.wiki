@@ -247,3 +247,8 @@ await Stakhanovise
 	.CreateForTheMotherland( new MyCustomStakhanoviseDefaultsProvider() )
 	. (...)
 ```
+
+### 8. Managing dependencies
+<a name="sk-manage-dependencies"></a>
+
+`TODO`
